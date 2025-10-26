@@ -1,0 +1,14 @@
+{
+  "name": "email-sender",
+  "version": "1.0.0",
+  "description": "Bulk email sender with Gmail SMTP",
+  "main": "emailSender.js",
+  "scripts": {
+    "start": "node emailSender.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.7",
+    "readline-sync": "^1.4.10",
+    "fs": "0.0.1-security"
+  }
+}

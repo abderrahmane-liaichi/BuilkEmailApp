@@ -1,0 +1,196 @@
+{
+  "smtpAccounts": [
+    {
+      "name": "Gmail Account 1",
+      "host": "smtp.gmail.com",
+      "port": 587,
+      "secure": false,
+      "auth": {
+        "user": "brandtide.mail@gmail.com",
+        "pass": "tgwq jtkr pael iewj"
+      },
+      "dailyLimit": 550,
+      "hourlyLimit": 100
+    },
+    {
+      "name": "Gmail Account 2",
+      "host": "smtp.gmail.com",
+      "port": 587,
+      "secure": false,
+      "auth": {
+        "user": "getgrowth.mail@gmail.com",
+        "pass": "cekt rbuz mbnt miyy"
+      },
+      "dailyLimit": 550,
+      "hourlyLimit": 100
+    },
+    {
+      "name": "Gmail Account 3",
+      "host": "smtp.gmail.com",
+      "port": 587,
+      "secure": false,
+      "auth": {
+        "user": "growthpluse.mailer@gmail.com",
+        "pass": "tbqr yjuw rsfi oveu"
+      },
+      "dailyLimit": 550,
+      "hourlyLimit": 100
+    },
+    {
+      "name": "Gmail Account 4",
+      "host": "smtp.gmail.com",
+      "port": 587,
+      "secure": false,
+      "auth": {
+        "user": "salesorbit.team@gmail.com",
+        "pass": "xxrk geyf secb rjfd"
+      },
+      "dailyLimit": 550,
+      "hourlyLimit": 100
+    },
+    {
+      "name": "Gmail Account 5",
+      "host": "smtp.gmail.com",
+      "port": 587,
+      "secure": false,
+      "auth": {
+        "user": "offeringnite.pro@gmail.com",
+        "pass": "glru wzbn yewl gtmf"
+      },
+      "dailyLimit": 550,
+      "hourlyLimit": 100
+    },
+    {
+      "name": "Gmail Account 6",
+      "host": "smtp.gmail.com",
+      "port": 587,
+      "secure": false,
+      "auth": {
+        "user": "boostpath.marketing@gmail.com",
+        "pass": "ymzm fygq kbzs kcwu"
+      },
+      "dailyLimit": 550,
+      "hourlyLimit": 100
+    },
+        {
+      "name": "Gmail Account 7",
+      "host": "smtp.gmail.com",
+      "port": 587,
+      "secure": false,
+      "auth": {
+        "user": "marketflarex@gmail.com",
+        "pass": "ofge oesg xrph muqb"
+      },
+      "dailyLimit": 550,
+      "hourlyLimit": 100
+    },
+            {
+      "name": "Gmail Account 8",
+      "host": "smtp.gmail.com",
+      "port": 587,
+      "secure": false,
+      "auth": {
+        "user": "smaykafire@gmail.com",
+        "pass": "mzui ekip kkqm riar"
+      },
+      "dailyLimit": 550,
+      "hourlyLimit": 100
+    },
+            {
+      "name": "Gmail Account 9",
+      "host": "smtp.gmail.com",
+      "port": 587,
+      "secure": false,
+      "auth": {
+        "user": "zazasmayka@gmail.com",
+        "pass": "lipf imkd suyi eyjm"
+      },
+      "dailyLimit": 550,
+      "hourlyLimit": 100
+    },
+    {
+      "name": "Gmail Account 10",
+      "host": "smtp.gmail.com",
+      "port": 587,
+      "secure": false,
+      "auth": {
+        "user": "developerwebal@gmail.com",
+        "pass": "xeih ydve xgbc kwpw"
+      },
+      "dailyLimit": 550,
+      "hourlyLimit": 100
+    },
+    {
+      "name": "Gmail Account 11",
+      "host": "smtp.gmail.com",
+      "port": 587,
+      "secure": false,
+      "auth": {
+        "user": "leadstormx.mail@gmail.com",
+        "pass": "jhee ctlq wrgl airs"
+      },
+      "dailyLimit": 550,
+      "hourlyLimit": 100
+    },
+        {
+      "name": "Gmail Account 12",
+      "host": "smtp.gmail.com",
+      "port": 587,
+      "secure": false,
+      "auth": {
+        "user": "cpahubflow@gmail.com",
+        "pass": "bamc dbhf jwgy zklq"
+      },
+      "dailyLimit": 550,
+      "hourlyLimit": 100
+    },
+            {
+      "name": "Gmail Account 13",
+      "host": "smtp.gmail.com",
+      "port": 587,
+      "secure": false,
+      "auth": {
+        "user": "affboosthq@gmail.com",
+        "pass": "iaqg ccua usbw kulv"
+      },
+      "dailyLimit": 550,
+      "hourlyLimit": 100
+    },
+            {
+      "name": "Gmail Account 14",
+      "host": "smtp.gmail.com",
+      "port": 587,
+      "secure": false,
+      "auth": {
+        "user": "offerpilot24@gmail.com",
+        "pass": "ptdy srbm faxg topm"
+      },
+      "dailyLimit": 550,
+      "hourlyLimit": 100
+    },
+            {
+      "name": "Gmail Account 15",
+      "host": "smtp.gmail.com",
+      "port": 587,
+      "secure": false,
+      "auth": {
+        "user": "clicksynergy.mail@gmail.com",
+        "pass": "nvtu wsiu uazq kpcv"
+      },
+      "dailyLimit": 550,
+      "hourlyLimit": 100
+    }
+
+  ],
+  "defaults": {
+    "senderName": "Dropweb",
+    "subject": "This The First Test Of This Version"
+  },
+  "sending": {
+    "delayBetweenEmails": 1000,
+    "emailsPerBatch": 50,
+    "batchDelay": 15000,
+    "maxRetries": 3,
+    "retryDelay": 5000
+  }
+}

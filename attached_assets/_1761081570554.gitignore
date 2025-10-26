@@ -1,0 +1,10 @@
+# Security - NEVER commit these
+config.json
+.env
+*.key
+*.pem
+smtp-usage.json
+
+# Logs
+*.log
+node_modules/
